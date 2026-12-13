@@ -1,4 +1,4 @@
-# HYDODrive Pi v1 – Raspberry Pi-Based Hydrogen-On-Demand Driver Board
+# HYDODrive Pi v1 – Based on Raspberry Pi or Arduino or their derivatives Hydrogen-On-Demand Driver Board
 
 HYDODrive Pi v1 is an open-source driver board designed to generate efficient resonant signals for a drycell electrolysis stack using a Raspberry Pi. This board focuses on signal generation, timing, and control — forming the heart of a modular hydrogen-on-demand system for research, education, and clean energy experimentation.
 
